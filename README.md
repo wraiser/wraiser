@@ -40,6 +40,21 @@
 
 ## 🚀 Featured Projects
 
+### [Shift Management Tool — Client Case Study](https://wraiser.github.io/shift-management-portfolio/)
+
+> **A browser-based shift management tool delivered for part-time staff operations, presented as a privacy-safe interactive case study.**
+
+- Manage up to 40 staff members across four job roles
+- Enter monthly shifts and apply reusable work patterns in bulk
+- Compare required and scheduled headcount by role and hourly time slot
+- Export three types of CSV reports and create JSON backups
+- Runs offline as a single HTML file and stores data locally in the browser
+- Public demo uses fictional names and shifts; no client or employee data is included
+
+[Live Case Study](https://wraiser.github.io/shift-management-portfolio/) · [Source](https://github.com/wraiser/shift-management-portfolio)
+
+`HTML` `CSS` `JavaScript` `localStorage` `CSV` `JSON`
+
 ### [terraform-aws-starter-modules](https://github.com/wraiser/terraform-aws-starter-modules)
 
 > **Production-ready Terraform modules for AWS (VPC, ALB, ECS Fargate) with full CI validation.**
