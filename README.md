@@ -67,7 +67,7 @@
 - Small web tools, admin panels, and landing pages
 - Built a 100-office prospect list and automated 73 form submissions for Atsumeeru's own outreach, with CSV/JSONL logs
 
-[Service Page](https://atsumeeru.jp/automation) · [Coconala](https://coconala.com/services/4594149) · [Lancers](https://www.lancers.jp/menu/detail/1363203)
+[Service Page](https://atsumeeru.jp/automation) · [Coconala (AI Automation)](https://coconala.com/services/4594149) · [Coconala (GAS & Sheets)](https://coconala.com/services/4594435) · [Coconala (Quick Consult)](https://coconala.com/services/4594391) · [Lancers](https://www.lancers.jp/menu/detail/1363203)
 
 `Node.js` `Puppeteer` `Python` `Google Apps Script` `AI` `CSV` `Email`
 
@@ -120,6 +120,7 @@ Available for SaaS / web app development, AI & scraping automation, AWS infrastr
 
 - **Portfolio**: [wraiser.github.io/portfolio](https://wraiser.github.io/portfolio/)
 - **Find me on**: [Lancers](https://www.lancers.jp/menu/detail/1363203) / [Coconala](https://coconala.com/services/4594149) / [CrowdWorks](https://crowdworks.jp/public/employees/3921632) / [Upwork](https://www.upwork.com/)
+- **Portfolio**: [wraiser.github.io/portfolio](https://wraiser.github.io/portfolio/) / **Atsumeeru case study**: [wraiser.github.io/portfolio/cases/atsumeeru](https://wraiser.github.io/portfolio/cases/atsumeeru/)
 
 ---
 
