@@ -1,14 +1,15 @@
 # 👋 Hi, I'm wraiser
 
-**Infrastructure Engineer × AI Automation × Indie Developer**
+**Indie SaaS Developer × AI Automation × Infrastructure Engineer**
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 🛠 **Specialty**: AWS × Terraform × CI/CD automation × Python tooling
+- 🛠 **Specialty**: B2B SaaS development (Next.js / SQLite / Stripe), AI & scraping automation, AWS × Terraform × CI/CD
 - 🌐 **Working hours**: JST (UTC+9). Comfortable with async work via Slack / Linear / GitHub PRs.
-- 🚀 Building production-ready infrastructure modules and lightweight automation tools.
+- 🚀 I build products end to end: planning, implementation, billing, deployment, and operation.
+- 📄 **Portfolio (Japanese)**: [wraiser.github.io/portfolio](https://wraiser.github.io/portfolio/)
 
 ---
 
@@ -39,6 +40,36 @@
 ---
 
 ## 🚀 Featured Projects
+
+### [Atsumeeru — Document Collection SaaS for Labor & Social Security Attorney Offices](https://atsumeeru.jp)
+
+> **A live B2B SaaS that turns client document requests, submissions, reminders, and progress tracking into one workflow.**
+
+- Public product: **https://atsumeeru.jp** (live, running on Fly.io Tokyo)
+- Multi-tenant authentication, 14-day trial, client management with CSV import/export, reusable request templates
+- Login-free public submission pages (mobile-friendly, file + text + checkbox, extension and size validation)
+- Manual and scheduled reminders (3 days before, due date, overdue), submission notifications, outbox retry
+- Stripe subscriptions (Checkout, customer portal, webhook sync), Resend email delivery, daily cron cleanup
+- Verified with a 14-scenario Puppeteer E2E suite: signup → request → public submission → reminders → billing → role checks → export → cancellation cleanup
+- Public code: **https://github.com/wraiser/atsumeeru** (secrets and customer data removed)
+
+[Live Product](https://atsumeeru.jp) · [Case Study](https://wraiser.github.io/portfolio/cases/atsumeeru/) · [Public Source](https://github.com/wraiser/atsumeeru)
+
+`Next.js` `React` `TypeScript` `SQLite` `Stripe` `Resend` `Fly.io` `Puppeteer`
+
+### [AI Automation & Scraping Services](https://atsumeeru.jp/automation)
+
+> **Freelance automation services built from the same engineering stack used in Atsumeeru.**
+
+- Public-data collection and CSV cleanup (scraping)
+- Form auto-fill / submission and email notification pipelines
+- Google Sheets / Google Apps Script automation
+- Small web tools, admin panels, and landing pages
+- Built a 100-office prospect list and automated 73 form submissions for Atsumeeru's own outreach, with CSV/JSONL logs
+
+[Service Page](https://atsumeeru.jp/automation) · [Coconala](https://coconala.com/services/4594149) · [Lancers](https://www.lancers.jp/menu/detail/1363203)
+
+`Node.js` `Puppeteer` `Python` `Google Apps Script` `AI` `CSV` `Email`
 
 ### [Shift Management Tool — Client Case Study](https://wraiser.github.io/shift-management-portfolio/)
 
@@ -85,9 +116,10 @@ Pairs naturally with `terraform-aws-starter-modules`. Self-tested in CI.
 
 ## 💼 Open for Freelance Work
 
-Available for AWS infrastructure, Terraform, CI/CD, and lightweight web app projects.
+Available for SaaS / web app development, AI & scraping automation, AWS infrastructure, Terraform, and CI/CD projects.
 
-- **Find me on**: [Upwork](https://www.upwork.com/) / [Lancers](https://www.lancers.jp/) / [Coconala](https://coconala.com/)
+- **Portfolio**: [wraiser.github.io/portfolio](https://wraiser.github.io/portfolio/)
+- **Find me on**: [Lancers](https://www.lancers.jp/menu/detail/1363203) / [Coconala](https://coconala.com/services/4594149) / [CrowdWorks](https://crowdworks.jp/public/employees/3921632) / [Upwork](https://www.upwork.com/)
 
 ---
 
