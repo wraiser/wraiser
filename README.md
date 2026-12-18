@@ -69,6 +69,8 @@
 
 [Service Page](https://atsumeeru.jp/automation) · [Coconala (AI Automation)](https://coconala.com/services/4594149) · [Coconala (GAS & Sheets)](https://coconala.com/services/4594435) · [Coconala (Scraping)](https://coconala.com/services/4594457) · [Coconala (Quick Consult)](https://coconala.com/services/4594391) · [Lancers](https://www.lancers.jp/menu/detail/1363203)
 
+**Digital product**: [Monthly Document Collection Kit for Labor & Social Security Attorney Offices](https://coconala.com/contents_market/pictures/cmxs8cptc03i58g0il7f80q47) (PDF, JPY 2,000)
+
 `Node.js` `Puppeteer` `Python` `Google Apps Script` `AI` `CSV` `Email`
 
 ### [Shift Management Tool — Client Case Study](https://wraiser.github.io/shift-management-portfolio/)
