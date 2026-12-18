@@ -71,6 +71,8 @@
 
 **Digital product**: [Monthly Document Collection Kit for Labor & Social Security Attorney Offices](https://coconala.com/contents_market/pictures/cmxs8cptc03i58g0il7f80q47) (PDF, JPY 2,000)
 
+**Digital product**: [100 Labor & Social Security Attorney Offices List](https://coconala.com/contents_market/pictures/cmxs9g9od03mj8y0imroyelje) (CSV: office name, prefecture, address, phone, URL, contact form, public email; JPY 3,000)
+
 `Node.js` `Puppeteer` `Python` `Google Apps Script` `AI` `CSV` `Email`
 
 ### [Shift Management Tool — Client Case Study](https://wraiser.github.io/shift-management-portfolio/)
