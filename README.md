@@ -10,6 +10,7 @@
 - 🌐 **Working hours**: JST (UTC+9). Comfortable with async work via Slack / Linear / GitHub PRs.
 - 🚀 I build products end to end: planning, implementation, billing, deployment, and operation.
 - 📄 **Portfolio (Japanese)**: [wraiser.github.io/portfolio](https://wraiser.github.io/portfolio/)
+- 🐦 **X (Japanese)**: [@wraiser_ai](https://x.com/wraiser_ai) — AI automation services & build notes
 
 ---
 
